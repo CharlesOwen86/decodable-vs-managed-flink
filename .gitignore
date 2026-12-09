@@ -47,3 +47,13 @@ override.tf.json
 .idea/
 .vscode/
 *.swp
+node_modules/
+.env.*
+!.env.example
+.vs/
+Debug/
+x64/
+Release/
+*.user
+logs/
+.ipynb_checkpoints/
