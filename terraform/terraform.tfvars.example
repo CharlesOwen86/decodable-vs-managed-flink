@@ -1,0 +1,17 @@
+# Copy to terraform.tfvars (gitignored) and fill in account-specific values.
+#   copy terraform\terraform.tfvars.example terraform\terraform.tfvars
+
+aws_region   = "us-east-1"
+project_name = "decodable-msf"
+environment  = "dev"
+
+# Leave empty to let Terraform generate a unique bucket name when S3 is on.
+bucket_name = ""
+
+# Stay local until you accept the bill.
+enable_s3      = false
+enable_kinesis = false
+enable_msf     = false
+
+kinesis_stream_mode = "ON_DEMAND"
+flink_runtime       = "FLINK-1_18"

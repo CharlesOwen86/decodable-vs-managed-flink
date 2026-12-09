@@ -1,0 +1,28 @@
+[project]
+name = "decodable-vs-managed-flink"
+version = "1.0.0"
+description = "Bake-off of Decodable-style Flink SQL vs a local MSF-like Python aggregator on the same events"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+  "ignore::DeprecationWarning",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 110
+src = ["compare", "tests"]
+exclude = [".venv", "data", "terraform/.terraform"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501", "UP017"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["compare"]

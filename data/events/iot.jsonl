@@ -1,0 +1,7 @@
+{"event_id":"iot-0001","stream":"iot","device_id":"sensor-a1","site":"baltimore-dock","temperature_c":18.5,"humidity_pct":41.0,"battery_pct":90.0,"status":"ok","ts":"2026-03-02T12:00:00Z"}
+{"event_id":"iot-0002","stream":"iot","device_id":"sensor-b2","site":"seattle-yard","temperature_c":20.1,"humidity_pct":55.5,"battery_pct":80.0,"status":"ok","ts":"2026-03-02T12:00:30Z"}
+{"event_id":"iot-hot","stream":"iot","device_id":"sensor-b2","site":"seattle-yard","temperature_c":99.0,"humidity_pct":55.5,"battery_pct":80.0,"status":"ok","ts":"2026-03-02T12:00:35Z"}
+{"event_id":"iot-0003","stream":"iot","device_id":"sensor-a1","site":"baltimore-dock","temperature_c":19.0,"humidity_pct":40.0,"battery_pct":88.0,"status":"ok","ts":"2026-03-02T12:01:00Z"}
+{"event_id":"iot-batt","stream":"iot","device_id":"sensor-c3","site":"newark-gate","temperature_c":16.0,"humidity_pct":33.0,"battery_pct":140.0,"status":"ok","ts":"2026-03-02T12:01:20Z"}
+{"event_id":"iot-0004","stream":"iot","device_id":"sensor-c3","site":"newark-gate","temperature_c":16.2,"humidity_pct":33.0,"battery_pct":70.0,"status":"warn","ts":"2026-03-02T12:01:45Z"}
+{"event_id":"iot-0005","stream":"iot","device_id":"sensor-b2","site":"seattle-yard","temperature_c":21.0,"humidity_pct":52.0,"battery_pct":79.0,"status":"ok","ts":"2026-03-02T12:02:10Z"}

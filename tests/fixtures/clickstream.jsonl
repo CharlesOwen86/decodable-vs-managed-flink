@@ -1,0 +1,3 @@
+{"event_id":"fx-1","stream":"clickstream","user_id":"user-1","session_id":"s1","event_type":"purchase","page":"/checkout","category":"shoes","product_id":"SKU-1","price_usd":10,"quantity":3,"country":"US","device":"web","ts":"2026-03-02T12:00:10Z"}
+{"event_id":"fx-2","stream":"clickstream","user_id":"user-2","session_id":"s1","event_type":"page_view","page":"/home","category":"shoes","product_id":"SKU-1","price_usd":0,"quantity":1,"country":"US","device":"web","ts":"2026-03-02T12:00:20Z"}
+{"event_id":"fx-bot","stream":"clickstream","user_id":"bot-1","session_id":"s1","event_type":"page_view","page":"/home","category":"shoes","product_id":"SKU-1","price_usd":0,"quantity":1,"country":"US","device":"web","ts":"2026-03-02T12:00:30Z"}
